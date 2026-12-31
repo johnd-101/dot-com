@@ -435,7 +435,7 @@ export default function Home() {
    </>}
 
    {preview&&<div className="fixed inset-0 z-50 grid place-items-center bg-black/70 p-3" onClick={()=>setPreview(null)}>
-    <div className="flex h-[80%] w-[70%] max-w-[80%] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" onClick={e=>e.stopPropagation()}>
+    <div className="flex h-[80%] w-[60%] max-w-[60%] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" onClick={e=>e.stopPropagation()}>
      <div className="flex items-center justify-between gap-3 border-b border-stone-200 px-5 py-3">
       <p className="truncate text-sm font-medium text-stone-800">{preview.title}</p>
       <div className="flex shrink-0 gap-2">
